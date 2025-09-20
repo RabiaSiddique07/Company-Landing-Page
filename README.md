@@ -14,18 +14,6 @@ This project demonstrates responsive web design principles using **media queries
 
 ---
 
-## Project Structure
-```
-
-company-landing-page/
-│── index.html      # Main landing page HTML
-│── style.css       # CSS styling with media queries
-│── assets/         # Images, icons, or other static files
-
-````
-
----
-
 ## Responsive Design
 
 This landing page adjusts dynamically:
